@@ -12,16 +12,11 @@
 ## 4. Reviews
 - Users can view reviews, logged in users can view, create, delete, and update reviews
 
-## 5. Comments
-- Logged in users can comment on reviews, edit and delete after.
-
 # Bonus features
 
-## 6. Profile
-- A user after sign up can navigate to their profile where they can update and customize the look of their profile
+## 5. Library
+- A logged in user can see their purchased games in their library
 
-## 7. Search
-- Users can search games and view them
+## 6. Funny/Helpful reviews
+- A logged in user can upvote or downvote a review whether they thought it was helpful or funny
 
-## 8. Order History
-- Users can see their recently purchased products
