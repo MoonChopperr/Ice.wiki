@@ -1,2 +1,2 @@
 # Schema
-![SchemaMVP](https://github.com/MoonChopperr/a-A-capstone/assets/146145323/b95af886-b4af-4eed-a604-bfb2f23063d0)
+![SchemaMVP](https://res.cloudinary.com/dxdktlvbj/image/upload/v1713479263/Github/IceSchema_suchdh.png)
